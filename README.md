@@ -1,61 +1,53 @@
-<div align="center">
+# Hi, I'm Riyaj 👋
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:020617,45:12306B,100:00C6FF&section=header&animation=twinkling" width="100%" alt="Header banner"/>
+### Java Full Stack Developer
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=46&duration=2500&pause=1500&color=00C6FF&center=true&vCenter=true&repeat=false&width=800&height=90&lines=RIYAJ+YUNUS+SHAIKH" alt="Riyaj Yunus Shaikh"/>
+I build web applications with Java on the back end and React.js on the front end.
 
-<img src="https://readme-typing-svg.demolab.com?font=Rajdhani&weight=700&size=24&duration=2600&pause=900&color=E2F3FF&center=true&vCenter=true&width=800&height=50&lines=Java+Full-Stack+Developer+%7C+Software+Engineer;Building+Scalable+Web+Applications;Spring+Boot+%7C+React.js+%7C+MySQL;Passionate+about+Backend+Architecture" alt="Animated introduction"/>
+## 🛠️ Tech Stack
 
-<br/>
+**Languages**
 
-<img src="https://img.shields.io/badge/EXPERIENCE-JAVA%20DEVELOPMENT%20OJT-0284C7?style=for-the-badge&labelColor=020617" alt="Experience"/>
-<img src="https://img.shields.io/badge/BASED%20IN-MAHARASHTRA-0284C7?style=for-the-badge&labelColor=020617" alt="Location"/>
-<img src="https://img.shields.io/badge/FOCUS-JAVA%20%C2%B7%20SPRING%20BOOT%20%C2%B7%20REACT-0284C7?style=for-the-badge&labelColor=020617" alt="Focus"/>
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/Oracle_SQL-F80000?style=for-the-badge)
 
-<br/><br/>
+**Frameworks**
 
-<a href="https://www.linkedin.com/in/riyajshaikh27"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:riyaj.s2700@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://github.com/Riyaj2700"><img src="https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?label=Follow&style=for-the-badge&logo=github&logoColor=white&color=0284C7&labelColor=020617" alt="GitHub followers"/></a>
-<img src="https://komarev.com/ghpvc/?username=Riyaj2700&style=flat-square&color=0284C7&label=PROFILE+VIEWS" alt="Profile views"/>
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
 
-</div>
+**Web**
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:020617,50:00C6FF,100:020617" width="100%" alt=""/>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white)
+![React](https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 
-<div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=1500&pause=1000&color=38BDF8&center=true&vCenter=true&repeat=false&width=700&height=55&lines=ABOUT+ME" alt="About me"/>
-</div>
+**DevOps and Tools**
 
-<table>
-<tr>
-<td width="58%" valign="top">
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge)
+![AWS EC2](https://img.shields.io/badge/AWS_EC2-232F3E?style=for-the-badge)
 
-# Hello, I'm Riyaj 👋 #
+## 🚀 Featured Project
 
-Java Full-Stack Developer based in Maharashtra, India. I specialize in building robust backend architectures and seamless frontend experiences.
+### 🚆 Train Reservation System
+A full-stack railway ticket booking and management application built with Spring Boot.
 
-My background includes hands-on experience through Java Development On-the-Job Training (OJT), where I focused on software quality assurance, database design, and full-stack integration using RESTful APIs.
+- 🔐 **Secure Access:** Stateless JWT authentication, BCrypt password hashing and separate customer and admin roles
+- 🔎 **Train Search:** Find trains by source and destination, with routes and live seat availability
+- 🎫 **Booking:** Transactional multi-passenger booking with fare calculation and unique PNR generation
+- ↩️ **PNR Lookup and Cancellation:** Check a reservation or cancel it and restore the seats automatically
+- ⚙️ **Also Included:** Centralized exception handling, a single-page web UI and seeded demo data
 
-- 💻 Backend development with **Java & Spring Boot**
-- 🌐 Interactive frontends with **React.js**
-- 🗄️ Database architecture with **MySQL & Oracle SQL**
+**Built with:** Java 17 · Spring Boot 3.2.5 · Spring Security · Spring Data JPA · JWT · H2 · Maven · Lombok
 
-</td>
-<td width="42%" valign="top">
+[View repository](https://github.com/Riyaj2700?tab=repositories)
 
-```bash
-$ whoami
-Riyaj Shaikh
+## 📫 Connect With Me
 
-$ cat profile.yml
-role:       Java Full-Stack Developer
-location:   Maharashtra, India
-experience: Java Development OJT
-core:       [Java, Spring Boot, React.js,
-             MySQL, Maven]
-focus:      [Web Apps, API Design,
-             Software QA]
-
-$echo$STATUS
-open_to_opportunities
+[![GitHub](https://img.shields.io/badge/Follow_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Riyaj2700)
